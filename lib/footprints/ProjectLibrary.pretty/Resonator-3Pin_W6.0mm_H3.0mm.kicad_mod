@@ -1,0 +1,340 @@
+(footprint "Resonator-3Pin_W6.0mm_H3.0mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Ceramic Resomator/Filter 6.0x3.0mm^2, length*width=6.0x3.0mm^2 package, package length=6.0mm, package width=3.0mm, 3 pins")
+	(tags "THT ceramic resonator filter")
+	(property "Reference" "REF**"
+		(at 0.25 -2.8 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "a9bbf713-54d8-40b0-8a0c-3c0901eca1e2")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -1.402693 -3.585145) (xy -1.321732 -3.564798) (xy -1.250002 -3.53191) (xy -1.186061 -3.486315)
+					(xy -1.133004 -3.429298) (xy -1.095157 -3.363513) (xy -1.071764 -3.287218) (xy -1.063561 -3.197888)
+					(xy -1.070805 -3.115241) (xy -1.091656 -3.042784) (xy -1.125621 -2.978609) (xy -1.173324 -2.921344)
+					(xy -1.22072 -2.883055) (xy -1.277063 -2.85226) (xy -1.343781 -2.829106) (xy -1.010646 -2.219)
+					(xy -1.273256 -2.219) (xy -1.567239 -2.79893) (xy -1.835747 -2.79893) (xy -1.835747 -2.219) (xy -2.043561 -2.219)
+					(xy -2.043561 -2.990416) (xy -1.835747 -2.990416) (xy -1.492781 -2.990416) (xy -1.43223 -2.997033)
+					(xy -1.380259 -3.016083) (xy -1.334976 -3.04752) (xy -1.299709 -3.089167) (xy -1.278613 -3.137787)
+					(xy -1.27129 -3.19558) (xy -1.278599 -3.254717) (xy -1.299472 -3.303582) (xy -1.334036 -3.34458)
+					(xy -1.378617 -3.375429) (xy -1.430226 -3.3942) (xy -1.490815 -3.400744) (xy -1.835747 -3.400744)
+					(xy -1.835747 -2.990416) (xy -2.043561 -2.990416) (xy -2.043561 -3.59223) (xy -1.494747 -3.59223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.090913 -2.219) (xy -0.785222 -2.219) (xy -0.785222 -3.59223) (xy 0.090913 -3.59223) (xy 0.090913 -3.400744)
+					(xy -0.577408 -3.400744) (xy -0.577408 -3.001358) (xy -0.005086 -3.001358) (xy -0.005086 -2.809872)
+					(xy -0.577408 -2.809872) (xy -0.577408 -2.410486) (xy 0.090913 -2.410486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.233591 -3.400744) (xy 0.563303 -3.400744) (xy 0.563303 -2.995887) (xy 1.131693 -2.995887)
+					(xy 1.131693 -2.804401) (xy 0.557404 -2.804401) (xy 0.557404 -2.219) (xy 0.355489 -2.219) (xy 0.355489 -3.59223)
+					(xy 1.233591 -3.59223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.607759 -3.224474) (xy 1.450979 -3.134287) (xy 1.392165 -3.224474) (xy 1.554843 -3.324406)
+					(xy 1.392165 -3.424423) (xy 1.450979 -3.514525) (xy 1.607759 -3.424423) (xy 1.607759 -3.614542)
+					(xy 1.725386 -3.614542) (xy 1.725386 -3.424423) (xy 1.882165 -3.514525) (xy 1.940979 -3.424423)
+					(xy 1.778301 -3.324406) (xy 1.940979 -3.224474) (xy 1.882165 -3.134287) (xy 1.725386 -3.224474)
+					(xy 1.725386 -3.034355) (xy 1.607759 -3.034355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.29711 -3.224474) (xy 2.14033 -3.134287) (xy 2.081516 -3.224474) (xy 2.244194 -3.324406) (xy 2.081516 -3.424423)
+					(xy 2.14033 -3.514525) (xy 2.29711 -3.424423) (xy 2.29711 -3.614542) (xy 2.414737 -3.614542) (xy 2.414737 -3.424423)
+					(xy 2.571516 -3.514525) (xy 2.63033 -3.424423) (xy 2.467652 -3.324406) (xy 2.63033 -3.224474) (xy 2.571516 -3.134287)
+					(xy 2.414737 -3.224474) (xy 2.414737 -3.034355) (xy 2.29711 -3.034355)
+				)
+			)
+		)
+	)
+	(property "Value" "Resonator-3Pin_W6.0mm_H3.0mm"
+		(at 2.5 2.7 0)
+		(layer "F.Fab")
+		(uuid "38d75911-8273-47e9-bfaa-c981295a59bb")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5c5156a8-7d89-468b-b9b4-4f1786ac8ef0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "f05456c1-5500-4dee-9ecb-806feb028da6")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.3 -2)
+		(end 4.3 -2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "35d01574-8604-4102-9589-ca60a9171975")
+	)
+	(fp_line
+		(start -4.3 2)
+		(end -4.3 -2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "8a4fc595-e49f-450d-9d50-354ab8132b42")
+	)
+	(fp_line
+		(start 4.3 -2)
+		(end 4.3 2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "16c94ad2-65d5-487b-8b57-83da3a56122b")
+	)
+	(fp_line
+		(start 4.3 2)
+		(end -4.3 2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b23a2d1b-ecbc-4ae6-a12e-4acd1d0af411")
+	)
+	(fp_line
+		(start -4.3 -2)
+		(end 4.3 -2)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "5541c59b-967e-4509-b43b-6c3db237e8ac")
+	)
+	(fp_line
+		(start -4.3 2)
+		(end -4.3 -2)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "3b335ff3-04ec-4b4d-9e3f-fcb263c30fda")
+	)
+	(fp_line
+		(start 4.3 -2)
+		(end 4.3 2)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "e89cc38c-cbc5-465c-8df0-5bb98ad6d274")
+	)
+	(fp_line
+		(start 4.3 2)
+		(end -4.3 2)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "b122063a-5d88-4cf0-a611-4ae9aefc6cac")
+	)
+	(fp_rect
+		(start -4.3 -2)
+		(end 4.3 2)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "9431faee-c718-4acd-b49a-27a52ccbf71a")
+	)
+	(fp_line
+		(start -1.5 -1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6b0d6a3b-1f3e-406e-a361-fbb542302084")
+	)
+	(fp_line
+		(start -1.5 -1.5)
+		(end 1.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f1498836-c896-4db9-81d0-d2e3130433c3")
+	)
+	(fp_line
+		(start -1.5 1.5)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0b7a4d74-a8b3-4e54-a054-77b6f3c2af3d")
+	)
+	(fp_line
+		(start -1.5 1.5)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "34fa8136-279a-4964-9f7a-bbabeb872a7a")
+	)
+	(fp_arc
+		(start -1.5 1.5)
+		(mid -3 0)
+		(end -1.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "55759e39-ecdf-4c17-b99f-f1c27fedb9ea")
+	)
+	(fp_arc
+		(start -1.5 1.5)
+		(mid -3 0)
+		(end -1.5 -1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "6e261128-77d4-417e-b5a1-7ba8aa83fd10")
+	)
+	(fp_arc
+		(start 1.5 -1.5)
+		(mid 3 0)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2470fd23-d64a-4495-8733-365ff49c5699")
+	)
+	(fp_arc
+		(start 1.5 -1.5)
+		(mid 3 0)
+		(end 1.5 1.5)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "75b3f186-0d1a-4723-874f-0a84b3dc3a0e")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "b90f7beb-a902-48c8-b888-e432b1dcfdb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 2.5 0)
+		(size 1.4 1.4)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.3)
+		(thermal_bridge_width 0.6)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.3)
+		(uuid "fb9b2fbd-c091-4553-8b76-5fa407be22f2")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.4 1.4)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.3)
+		(thermal_bridge_width 0.6)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.3)
+		(uuid "de9193f8-2312-40ab-b4b7-5c2d8995878e")
+	)
+	(pad "3" thru_hole circle
+		(at -2.5 0)
+		(size 1.4 1.4)
+		(drill 1.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.3)
+		(thermal_bridge_width 0.6)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.3)
+		(uuid "72beef75-7037-416b-ad01-adc317badaca")
+	)
+	(embedded_fonts yes)
+	(model "${KICAD9_3DMODEL_DIR}/Crystal.3dshapes/Resonator-3Pin_W6.0mm_H3.0mm.wrl"
+		(offset
+			(xyz -2.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -0)
+		)
+	)
+)

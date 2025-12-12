@@ -1,0 +1,217 @@
+(footprint "ALPS_Keyswitch_Reset"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 0 -8.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d9f3c696-4c34-4350-8903-39048a8d091f")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.1)
+			)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -1.652693 -9.285145) (xy -1.571732 -9.264798) (xy -1.500002 -9.23191) (xy -1.436061 -9.186315)
+					(xy -1.383004 -9.129298) (xy -1.345157 -9.063513) (xy -1.321764 -8.987218) (xy -1.313561 -8.897888)
+					(xy -1.320805 -8.815241) (xy -1.341656 -8.742784) (xy -1.375621 -8.678609) (xy -1.423324 -8.621344)
+					(xy -1.47072 -8.583055) (xy -1.527063 -8.55226) (xy -1.593781 -8.529106) (xy -1.260646 -7.919)
+					(xy -1.523256 -7.919) (xy -1.817239 -8.49893) (xy -2.085747 -8.49893) (xy -2.085747 -7.919) (xy -2.293561 -7.919)
+					(xy -2.293561 -8.690416) (xy -2.085747 -8.690416) (xy -1.742781 -8.690416) (xy -1.68223 -8.697033)
+					(xy -1.630259 -8.716083) (xy -1.584976 -8.74752) (xy -1.549709 -8.789167) (xy -1.528613 -8.837787)
+					(xy -1.52129 -8.89558) (xy -1.528599 -8.954717) (xy -1.549472 -9.003582) (xy -1.584036 -9.04458)
+					(xy -1.628617 -9.075429) (xy -1.680226 -9.0942) (xy -1.740815 -9.100744) (xy -2.085747 -9.100744)
+					(xy -2.085747 -8.690416) (xy -2.293561 -8.690416) (xy -2.293561 -9.29223) (xy -1.744747 -9.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy -0.159086 -7.919) (xy -1.035222 -7.919) (xy -1.035222 -9.29223) (xy -0.159086 -9.29223) (xy -0.159086 -9.100744)
+					(xy -0.827408 -9.100744) (xy -0.827408 -8.701358) (xy -0.255086 -8.701358) (xy -0.255086 -8.509872)
+					(xy -0.827408 -8.509872) (xy -0.827408 -8.110486) (xy -0.159086 -8.110486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.983591 -9.100744) (xy 0.313303 -9.100744) (xy 0.313303 -8.695887) (xy 0.881693 -8.695887)
+					(xy 0.881693 -8.504401) (xy 0.307404 -8.504401) (xy 0.307404 -7.919) (xy 0.105489 -7.919) (xy 0.105489 -9.29223)
+					(xy 0.983591 -9.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.357759 -8.924474) (xy 1.200979 -8.834287) (xy 1.142165 -8.924474) (xy 1.304843 -9.024406)
+					(xy 1.142165 -9.124423) (xy 1.200979 -9.214525) (xy 1.357759 -9.124423) (xy 1.357759 -9.314542)
+					(xy 1.475386 -9.314542) (xy 1.475386 -9.124423) (xy 1.632165 -9.214525) (xy 1.690979 -9.124423)
+					(xy 1.528301 -9.024406) (xy 1.690979 -8.924474) (xy 1.632165 -8.834287) (xy 1.475386 -8.924474)
+					(xy 1.475386 -8.734355) (xy 1.357759 -8.734355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.04711 -8.924474) (xy 1.89033 -8.834287) (xy 1.831516 -8.924474) (xy 1.994194 -9.024406) (xy 1.831516 -9.124423)
+					(xy 1.89033 -9.214525) (xy 2.04711 -9.124423) (xy 2.04711 -9.314542) (xy 2.164737 -9.314542) (xy 2.164737 -9.124423)
+					(xy 2.321516 -9.214525) (xy 2.38033 -9.124423) (xy 2.217652 -9.024406) (xy 2.38033 -8.924474) (xy 2.321516 -8.834287)
+					(xy 2.164737 -8.924474) (xy 2.164737 -8.734355) (xy 2.04711 -8.734355)
+				)
+			)
+		)
+	)
+	(property "Value" "ALPS_Keyswitch_Reset"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "16a82166-64a8-4c64-ab99-424864651eb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "b360904e-d616-4de4-855d-f228e493714d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "aa2232ad-b09e-4f95-93ac-d786fc7a578d")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -7 -7)
+		(end 7 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f5056e64-c200-4461-b69e-fc8ac8c94520")
+	)
+	(fp_line
+		(start -7 7)
+		(end -7 -7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "662b0e52-f834-4d6f-a50e-8b7b2599e67d")
+	)
+	(fp_line
+		(start 7 -7)
+		(end 7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "b0481ce7-c5dc-4aaf-9307-47c5f4b5cfc6")
+	)
+	(fp_line
+		(start 7 7)
+		(end -7 7)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "5be246b2-413d-40a9-acf3-7596b8bdc34b")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ef3b801d-e486-4e7f-81a6-0ab439bebf96")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole rect
+		(at -5 -4.25)
+		(size 2.1 2.1)
+		(drill 1.55)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "9ec0927a-1172-4d88-aec1-80975d3a5fb3")
+	)
+	(pad "2" thru_hole rect
+		(at 5 -3.325)
+		(size 2.1 2.1)
+		(drill 1.55)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "cadf2b9b-f543-4911-8974-6a5bafa1b0ff")
+	)
+	(pad "SH" thru_hole rect
+		(at -4.5 3.5)
+		(size 2 2)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "549cfc24-7019-46e2-a370-4d7bfcec4218")
+	)
+	(pad "SH" thru_hole circle
+		(at 0 0)
+		(size 4.25 4.25)
+		(drill 2.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(solder_mask_margin -0.625)
+		(thermal_bridge_width 1.75)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.25)
+		(uuid "36335ad8-8120-4bfa-aceb-7c3458d28bfc")
+	)
+	(pad "SH" thru_hole rect
+		(at 4.5 3.5)
+		(size 2 2)
+		(drill 1.15)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "cff4f8a0-28d3-4293-bec6-71a63963dda1")
+	)
+	(embedded_fonts yes)
+	(model "${KIPRJMOD}/lib/3dmodels/Nintendo_Reset_ALPS_Keyswitch.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

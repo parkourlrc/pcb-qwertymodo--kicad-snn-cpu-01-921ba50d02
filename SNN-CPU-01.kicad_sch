@@ -1,0 +1,189 @@
+(kicad_sch
+	(version 20250114)
+	(generator "eeschema")
+	(generator_version "9.0")
+	(uuid "fc58ba9a-afa6-4fb7-88f0-2a5ff0061496")
+	(paper "A4")
+	(title_block
+		(title "Super Nintendo Entertainment System")
+		(date "2025-05-05")
+		(rev "0.9")
+		(company "qwertymodo")
+		(comment 1 "SNN-CPU-01(1997)")
+	)
+	(lib_symbols)
+	(sheet
+		(at 96.52 92.71)
+		(size 38.1 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "2be42e56-aeb5-4ccb-a47a-0b2d912b0505")
+		(property "Sheetname" "IO"
+			(at 96.52 91.9984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "IO.kicad_sch"
+			(at 96.52 128.8546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SNN-CPU-01"
+				(path "/fc58ba9a-afa6-4fb7-88f0-2a5ff0061496"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 96.52 50.8)
+		(size 38.1 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "959843ce-03ed-4eac-9b66-6bdb5f451340")
+		(property "Sheetname" "Main SOC"
+			(at 96.52 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Main SOC.kicad_sch"
+			(at 96.52 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SNN-CPU-01"
+				(path "/fc58ba9a-afa6-4fb7-88f0-2a5ff0061496"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 140.97 92.71)
+		(size 38.1 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "cdb5a8b1-e770-4b70-b3d5-fe39311dba7d")
+		(property "Sheetname" "AV"
+			(at 140.97 91.9984 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "AV.kicad_sch"
+			(at 140.97 128.8546 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SNN-CPU-01"
+				(path "/fc58ba9a-afa6-4fb7-88f0-2a5ff0061496"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 140.97 50.8)
+		(size 38.1 35.56)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0.0000)
+		)
+		(uuid "ed295ad0-f6e0-4c71-be31-368bde8a978a")
+		(property "Sheetname" "Power"
+			(at 140.97 50.0884 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power.kicad_sch"
+			(at 140.97 86.9446 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "SNN-CPU-01"
+				(path "/fc58ba9a-afa6-4fb7-88f0-2a5ff0061496"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

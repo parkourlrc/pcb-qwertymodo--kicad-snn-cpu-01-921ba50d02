@@ -1,0 +1,302 @@
+(footprint "D_MiniMELF"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Diode Mini-MELF (SOD-80)")
+	(tags "Diode Mini-MELF (SOD-80)")
+	(property "Reference" "REF**"
+		(at 0 -2.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "f3da585b-7a31-4a7b-ba5b-a69ba06f9c21")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -1.652693 -3.285145) (xy -1.571732 -3.264798) (xy -1.500002 -3.23191) (xy -1.436061 -3.186315)
+					(xy -1.383004 -3.129298) (xy -1.345157 -3.063513) (xy -1.321764 -2.987218) (xy -1.313561 -2.897888)
+					(xy -1.320805 -2.815241) (xy -1.341656 -2.742784) (xy -1.375621 -2.678609) (xy -1.423324 -2.621344)
+					(xy -1.47072 -2.583055) (xy -1.527063 -2.55226) (xy -1.593781 -2.529106) (xy -1.260646 -1.919)
+					(xy -1.523256 -1.919) (xy -1.817239 -2.49893) (xy -2.085747 -2.49893) (xy -2.085747 -1.919) (xy -2.293561 -1.919)
+					(xy -2.293561 -2.690416) (xy -2.085747 -2.690416) (xy -1.742781 -2.690416) (xy -1.68223 -2.697033)
+					(xy -1.630259 -2.716083) (xy -1.584976 -2.74752) (xy -1.549709 -2.789167) (xy -1.528613 -2.837787)
+					(xy -1.52129 -2.89558) (xy -1.528599 -2.954717) (xy -1.549472 -3.003582) (xy -1.584036 -3.04458)
+					(xy -1.628617 -3.075429) (xy -1.680226 -3.0942) (xy -1.740815 -3.100744) (xy -2.085747 -3.100744)
+					(xy -2.085747 -2.690416) (xy -2.293561 -2.690416) (xy -2.293561 -3.29223) (xy -1.744747 -3.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy -0.159086 -1.919) (xy -1.035222 -1.919) (xy -1.035222 -3.29223) (xy -0.159086 -3.29223) (xy -0.159086 -3.100744)
+					(xy -0.827408 -3.100744) (xy -0.827408 -2.701358) (xy -0.255086 -2.701358) (xy -0.255086 -2.509872)
+					(xy -0.827408 -2.509872) (xy -0.827408 -2.110486) (xy -0.159086 -2.110486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.983591 -3.100744) (xy 0.313303 -3.100744) (xy 0.313303 -2.695887) (xy 0.881693 -2.695887)
+					(xy 0.881693 -2.504401) (xy 0.307404 -2.504401) (xy 0.307404 -1.919) (xy 0.105489 -1.919) (xy 0.105489 -3.29223)
+					(xy 0.983591 -3.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.357759 -2.924474) (xy 1.200979 -2.834287) (xy 1.142165 -2.924474) (xy 1.304843 -3.024406)
+					(xy 1.142165 -3.124423) (xy 1.200979 -3.214525) (xy 1.357759 -3.124423) (xy 1.357759 -3.314542)
+					(xy 1.475386 -3.314542) (xy 1.475386 -3.124423) (xy 1.632165 -3.214525) (xy 1.690979 -3.124423)
+					(xy 1.528301 -3.024406) (xy 1.690979 -2.924474) (xy 1.632165 -2.834287) (xy 1.475386 -2.924474)
+					(xy 1.475386 -2.734355) (xy 1.357759 -2.734355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.04711 -2.924474) (xy 1.89033 -2.834287) (xy 1.831516 -2.924474) (xy 1.994194 -3.024406) (xy 1.831516 -3.124423)
+					(xy 1.89033 -3.214525) (xy 2.04711 -3.124423) (xy 2.04711 -3.314542) (xy 2.164737 -3.314542) (xy 2.164737 -3.124423)
+					(xy 2.321516 -3.214525) (xy 2.38033 -3.124423) (xy 2.217652 -3.024406) (xy 2.38033 -2.924474) (xy 2.321516 -2.834287)
+					(xy 2.164737 -2.924474) (xy 2.164737 -2.734355) (xy 2.04711 -2.734355)
+				)
+			)
+		)
+	)
+	(property "Value" "D_MiniMELF"
+		(at 0 2.5 0)
+		(layer "F.Fab")
+		(uuid "619bbaf0-2ccd-44aa-96e2-e1146e200fb9")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a8f4bd2e-8e72-4c38-8eed-6176759e1604")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "37726e36-b11d-4701-892b-abf837091ef7")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -7.4 2.35)
+		(end -5.5 2.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "553c394f-9b3d-4e63-8049-af58fddc257f")
+	)
+	(fp_line
+		(start -5.5 2.35)
+		(end -5.5 1.45)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d142f5d8-2fd9-4429-bd9a-a40f9ea641ec")
+	)
+	(fp_line
+		(start -5.5 2.35)
+		(end -5.5 3.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "70b8c92b-445b-4fc6-9070-5b2df0ceba98")
+	)
+	(fp_line
+		(start -5.5 2.35)
+		(end -4.6 1.45)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "d4031f0f-caa4-4ebf-848b-b5b9ca54c92f")
+	)
+	(fp_line
+		(start -4.6 1.45)
+		(end -4.6 3.25)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "0f217189-5e4a-4338-b339-b95a43704883")
+	)
+	(fp_line
+		(start -4.6 2.35)
+		(end -2.9 2.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "11140bf2-e1c8-465c-880f-96304a05fcad")
+	)
+	(fp_line
+		(start -4.6 3.25)
+		(end -5.5 2.35)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "a9439a5f-f204-44bb-89be-7db71ca35dc5")
+	)
+	(fp_line
+		(start -3.6 -1.4)
+		(end -3.6 1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ec35e8bb-728c-4294-bd93-f9194b79ecba")
+	)
+	(fp_line
+		(start -3.6 1.4)
+		(end 3.6 1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "3a332559-473e-4848-b2f6-d3061c38b240")
+	)
+	(fp_line
+		(start 3.6 -1.4)
+		(end -3.6 -1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "05943c32-cf1b-4386-ba71-25c60968c539")
+	)
+	(fp_line
+		(start 3.6 -1.4)
+		(end 3.6 1.4)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "970d3bfe-03f1-4b57-90a9-ef2d1e10e4df")
+	)
+	(fp_rect
+		(start -3.6 -1.4)
+		(end 3.6 1.4)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "5f5efff3-1306-4acb-be54-03c1f73ce87a")
+	)
+	(fp_line
+		(start -1.65 -0.8)
+		(end 1.65 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "5246145b-99ff-45c4-b11d-fa8c84abcb0e")
+	)
+	(fp_line
+		(start -1.65 0.8)
+		(end -1.65 -0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "f4b3e05b-f3e0-412c-ac84-ac89b65572ee")
+	)
+	(fp_line
+		(start 1.65 -0.8)
+		(end 1.65 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "2f2d0580-8bcc-45e8-9dd8-ccf9de53edda")
+	)
+	(fp_line
+		(start 1.65 0.8)
+		(end -1.65 0.8)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "d3b979e8-3558-4d69-b357-7d5f1052823d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 -2.5 0)
+		(layer "F.Fab")
+		(uuid "79635b5c-fac5-4ced-bfcd-ebb7d856d44c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.1 0)
+		(size 2 1.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "ced81837-1e2e-4557-bc18-6de02620aa64")
+	)
+	(pad "2" smd rect
+		(at 2.1 0)
+		(size 2 1.85)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "1f87009a-874d-4975-9247-cfcd4a24dc0c")
+	)
+	(embedded_fonts yes)
+	(model "${KICAD9_3DMODEL_DIR}/Diode_SMD.3dshapes/D_MiniMELF.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

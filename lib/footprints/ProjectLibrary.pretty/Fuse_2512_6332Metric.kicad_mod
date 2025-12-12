@@ -1,0 +1,260 @@
+(footprint "Fuse_2512_6332Metric"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Fuse SMD 2512 (6332 Metric), square (rectangular) end terminal, IPC-7351 nominal, (Body size source: http://www.tortai-tech.com/upload/download/2011102023233369053.pdf), generated with kicad-footprint-generator")
+	(tags "fuse")
+	(property "Reference" "REF**"
+		(at 4 -2.5 0)
+		(layer "F.SilkS")
+		(uuid "b5ecf097-b22a-48d7-bc66-46eb8f907e9b")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.15)
+			)
+			(justify right bottom)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -0.103035 -4.104145) (xy -0.022074 -4.083798) (xy 0.049655 -4.05091) (xy 0.113596 -4.005315)
+					(xy 0.166653 -3.948298) (xy 0.2045 -3.882513) (xy 0.227893 -3.806218) (xy 0.236096 -3.716888) (xy 0.228852 -3.634241)
+					(xy 0.208001 -3.561784) (xy 0.174036 -3.497609) (xy 0.126333 -3.440344) (xy 0.078937 -3.402055)
+					(xy 0.022594 -3.37126) (xy -0.044123 -3.348106) (xy 0.289011 -2.738) (xy 0.026401 -2.738) (xy -0.267581 -3.31793)
+					(xy -0.536089 -3.31793) (xy -0.536089 -2.738) (xy -0.743903 -2.738) (xy -0.743903 -3.509416) (xy -0.536089 -3.509416)
+					(xy -0.193123 -3.509416) (xy -0.132572 -3.516033) (xy -0.080601 -3.535083) (xy -0.035318 -3.56652)
+					(xy -0.000051 -3.608167) (xy 0.021044 -3.656787) (xy 0.028367 -3.71458) (xy 0.021058 -3.773717)
+					(xy 0.000185 -3.822582) (xy -0.034378 -3.86358) (xy -0.078959 -3.894429) (xy -0.130568 -3.9132)
+					(xy -0.191157 -3.919744) (xy -0.536089 -3.919744) (xy -0.536089 -3.509416) (xy -0.743903 -3.509416)
+					(xy -0.743903 -4.11123) (xy -0.195089 -4.11123)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.390571 -2.738) (xy 0.514435 -2.738) (xy 0.514435 -4.11123) (xy 1.390571 -4.11123) (xy 1.390571 -3.919744)
+					(xy 0.722249 -3.919744) (xy 0.722249 -3.520358) (xy 1.294571 -3.520358) (xy 1.294571 -3.328872)
+					(xy 0.722249 -3.328872) (xy 0.722249 -2.929486) (xy 1.390571 -2.929486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.533249 -3.919744) (xy 1.862961 -3.919744) (xy 1.862961 -3.514887) (xy 2.431351 -3.514887)
+					(xy 2.431351 -3.323401) (xy 1.857062 -3.323401) (xy 1.857062 -2.738) (xy 1.655147 -2.738) (xy 1.655147 -4.11123)
+					(xy 2.533249 -4.11123)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.907417 -3.743474) (xy 2.750637 -3.653287) (xy 2.691823 -3.743474) (xy 2.854501 -3.843406)
+					(xy 2.691823 -3.943423) (xy 2.750637 -4.033525) (xy 2.907417 -3.943423) (xy 2.907417 -4.133542)
+					(xy 3.025044 -4.133542) (xy 3.025044 -3.943423) (xy 3.181823 -4.033525) (xy 3.240637 -3.943423)
+					(xy 3.077959 -3.843406) (xy 3.240637 -3.743474) (xy 3.181823 -3.653287) (xy 3.025044 -3.743474)
+					(xy 3.025044 -3.553355) (xy 2.907417 -3.553355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 3.596768 -3.743474) (xy 3.439988 -3.653287) (xy 3.381174 -3.743474) (xy 3.543852 -3.843406)
+					(xy 3.381174 -3.943423) (xy 3.439988 -4.033525) (xy 3.596768 -3.943423) (xy 3.596768 -4.133542)
+					(xy 3.714395 -4.133542) (xy 3.714395 -3.943423) (xy 3.871174 -4.033525) (xy 3.929988 -3.943423)
+					(xy 3.76731 -3.843406) (xy 3.929988 -3.743474) (xy 3.871174 -3.653287) (xy 3.714395 -3.743474)
+					(xy 3.714395 -3.553355) (xy 3.596768 -3.553355)
+				)
+			)
+		)
+	)
+	(property "Value" "Fuse_2512_6332Metric"
+		(at 0 2.63 0)
+		(layer "F.Fab")
+		(uuid "1e4fc732-7722-4e86-8962-7f4125c375b0")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "a19bf22e-666e-47cb-8bc6-9968238bfbc0")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "8975a514-ce9b-45e7-ab6c-44510c1171b2")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -4 -2)
+		(end -4 2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "6ea35422-dbdd-43a7-8a9c-ef9c94353226")
+	)
+	(fp_line
+		(start -4 -2)
+		(end 4 -2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8096d588-0e13-4053-86f0-7faeb279d318")
+	)
+	(fp_line
+		(start -4 2)
+		(end 4 2)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c349b114-db0e-4808-b8c5-cd460c2b70e7")
+	)
+	(fp_line
+		(start 4 -2)
+		(end 4 2)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "392f5e40-5e1f-4715-9434-f1fb00fb87e4")
+	)
+	(fp_line
+		(start -4.2 -2.2)
+		(end 4.2 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "1ade7f08-d33a-4b06-9dfd-cc9781615151")
+	)
+	(fp_line
+		(start -4.2 2.2)
+		(end -4.2 -2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "c13aba97-e111-4357-8c71-08d981a6501c")
+	)
+	(fp_line
+		(start 4.2 -2.2)
+		(end 4.2 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "b29f140b-308b-449b-94b1-8dd82e3505dc")
+	)
+	(fp_line
+		(start 4.2 2.2)
+		(end -4.2 2.2)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(layer "F.CrtYd")
+		(uuid "db89e805-63f3-4540-9bac-5fb5a1543462")
+	)
+	(fp_line
+		(start -3.15 -1.6)
+		(end 3.15 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "af865a0b-d2e4-4783-8731-9e3fb1fef2d6")
+	)
+	(fp_line
+		(start -3.15 1.6)
+		(end -3.15 -1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "568b94ac-888e-43b2-a31e-05e5d5943125")
+	)
+	(fp_line
+		(start 3.15 -1.6)
+		(end 3.15 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ddc6321c-8039-4536-b853-f4047e21ef16")
+	)
+	(fp_line
+		(start 3.15 1.6)
+		(end -3.15 1.6)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "275d157f-6fc1-4509-b49f-6fcd1745bd22")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "f886759f-302d-4e32-bfc2-b3d605b213cc")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" smd rect
+		(at -2.55 0)
+		(size 2.2 3.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "66786954-ecb1-44f7-b9d8-9c454c81c9f6")
+	)
+	(pad "2" smd rect
+		(at 2.55 0)
+		(size 2.2 3.35)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "933a6d70-cc8b-4dea-89bf-84227e51138d")
+	)
+	(embedded_fonts no)
+	(model "${KIPRJMOD}/lib/3dmodels/Fuse_6226Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 -90)
+		)
+	)
+)

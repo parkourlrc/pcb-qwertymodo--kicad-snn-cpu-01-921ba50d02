@@ -1,0 +1,187 @@
+(footprint "BarrelJack_SNN"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at -4.9 4 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "61ddac6d-d868-4312-af35-1f0cb8a5f6bd")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.1)
+			)
+			(justify top)
+		)
+		(render_cache "REF**" 270
+			(polygon
+				(pts
+					(xy -4.926769 2.255252) (xy -4.933854 2.347306) (xy -4.954201 2.428267) (xy -4.987089 2.499997)
+					(xy -5.032684 2.563938) (xy -5.089701 2.616995) (xy -5.155486 2.654842) (xy -5.231781 2.678235)
+					(xy -5.321111 2.686438) (xy -5.403758 2.679194) (xy -5.476215 2.658343) (xy -5.54039 2.624378)
+					(xy -5.597655 2.576675) (xy -5.635944 2.529279) (xy -5.666739 2.472936) (xy -5.689893 2.406218)
+					(xy -6.3 2.739353) (xy -6.3 2.476743) (xy -5.86695 2.257218) (xy -5.528583 2.257218) (xy -5.521966 2.317769)
+					(xy -5.502916 2.36974) (xy -5.471479 2.415023) (xy -5.429832 2.45029) (xy -5.381212 2.471386) (xy -5.323419 2.478709)
+					(xy -5.264282 2.4714) (xy -5.215417 2.450527) (xy -5.174419 2.415963) (xy -5.14357 2.371382) (xy -5.124799 2.319773)
+					(xy -5.118255 2.259184) (xy -5.118255 1.914252) (xy -5.528583 1.914252) (xy -5.528583 2.257218)
+					(xy -5.86695 2.257218) (xy -5.720069 2.18276) (xy -5.720069 1.914252) (xy -6.3 1.914252) (xy -6.3 1.706438)
+					(xy -4.926769 1.706438)
+				)
+			)
+			(polygon
+				(pts
+					(xy -6.3 3.840913) (xy -6.3 2.964777) (xy -4.926769 2.964777) (xy -4.926769 3.840913) (xy -5.118255 3.840913)
+					(xy -5.118255 3.172591) (xy -5.517641 3.172591) (xy -5.517641 3.744913) (xy -5.709127 3.744913)
+					(xy -5.709127 3.172591) (xy -6.108513 3.172591) (xy -6.108513 3.840913)
+				)
+			)
+			(polygon
+				(pts
+					(xy -5.118255 4.983591) (xy -5.118255 4.313303) (xy -5.523112 4.313303) (xy -5.523112 4.881693)
+					(xy -5.714598 4.881693) (xy -5.714598 4.307404) (xy -6.3 4.307404) (xy -6.3 4.105489) (xy -4.926769 4.105489)
+					(xy -4.926769 4.983591)
+				)
+			)
+			(polygon
+				(pts
+					(xy -5.294525 5.357759) (xy -5.384712 5.200979) (xy -5.294525 5.142165) (xy -5.194593 5.304843)
+					(xy -5.094576 5.142165) (xy -5.004474 5.200979) (xy -5.094576 5.357759) (xy -4.904457 5.357759)
+					(xy -4.904457 5.475386) (xy -5.094576 5.475386) (xy -5.004474 5.632165) (xy -5.094576 5.690979)
+					(xy -5.194593 5.528301) (xy -5.294525 5.690979) (xy -5.384712 5.632165) (xy -5.294525 5.475386)
+					(xy -5.484644 5.475386) (xy -5.484644 5.357759)
+				)
+			)
+			(polygon
+				(pts
+					(xy -5.294525 6.04711) (xy -5.384712 5.89033) (xy -5.294525 5.831516) (xy -5.194593 5.994194) (xy -5.094576 5.831516)
+					(xy -5.004474 5.89033) (xy -5.094576 6.04711) (xy -4.904457 6.04711) (xy -4.904457 6.164737) (xy -5.094576 6.164737)
+					(xy -5.004474 6.321516) (xy -5.094576 6.38033) (xy -5.194593 6.217652) (xy -5.294525 6.38033) (xy -5.384712 6.321516)
+					(xy -5.294525 6.164737) (xy -5.484644 6.164737) (xy -5.484644 6.04711)
+				)
+			)
+		)
+	)
+	(property "Value" "BarrelJack_SNN"
+		(at 0 10 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "34477ad5-0dfe-4d13-a40c-2b70106ccc1c")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7e2ce664-68a4-455a-b02a-2b91befc52ae")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "de43950a-1dc1-4765-a5f8-8327d3d60b8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4 -3)
+		(end -4 9)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "9768ee73-0d5b-4694-836c-4add9df2f059")
+	)
+	(fp_line
+		(start -4 9)
+		(end 4 9)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "e05ba282-5a33-467f-8ce3-b13824a1336e")
+	)
+	(fp_line
+		(start 4 -3)
+		(end -4 -3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "428f7fb0-033e-4b96-81ef-462fa3b92afc")
+	)
+	(fp_line
+		(start 4 9)
+		(end 4 -3)
+		(stroke
+			(width 0.2)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d3a4f857-58e1-4040-9bec-c59d268e89e2")
+	)
+	(fp_line
+		(start -4 -5)
+		(end 4 -5)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(layer "F.Fab")
+		(uuid "0809280a-2931-4276-a5d3-9164cf7c1cc3")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "ab18dc3d-db1d-46a7-a789-cb9a271d5440")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole oval
+		(at 0 0)
+		(size 4.9 2.7)
+		(drill oval 3.2 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "d7611800-543b-4320-beef-2e8e1b672d0e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 6)
+		(size 2.7 2.7)
+		(drill 1.6)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_angle 0)
+		(uuid "456c7253-7eea-463b-bf5e-fd40e524051b")
+	)
+	(embedded_fonts yes)
+)

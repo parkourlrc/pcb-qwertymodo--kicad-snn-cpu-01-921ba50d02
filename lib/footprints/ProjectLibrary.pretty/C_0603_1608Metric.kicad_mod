@@ -1,0 +1,223 @@
+(footprint "C_0603_1608Metric"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "Capacitor SMD 0603 (1608 Metric), square (rectangular) end terminal, IPC_7351 nominal, (Body size source: IPC-SM-782 page 76, https://www.pcb-3d.com/wordpress/wp-content/uploads/ipc-sm-782a_amendment_1_and_2.pdf), generated with kicad-footprint-generator")
+	(tags "capacitor")
+	(property "Reference" "REF**"
+		(at 0 -2 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d8b50c90-0233-4120-8eb7-fd37553c1dae")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.25)
+			)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -1.652693 -2.785145) (xy -1.571732 -2.764798) (xy -1.500002 -2.73191) (xy -1.436061 -2.686315)
+					(xy -1.383004 -2.629298) (xy -1.345157 -2.563513) (xy -1.321764 -2.487218) (xy -1.313561 -2.397888)
+					(xy -1.320805 -2.315241) (xy -1.341656 -2.242784) (xy -1.375621 -2.178609) (xy -1.423324 -2.121344)
+					(xy -1.47072 -2.083055) (xy -1.527063 -2.05226) (xy -1.593781 -2.029106) (xy -1.260646 -1.419)
+					(xy -1.523256 -1.419) (xy -1.817239 -1.99893) (xy -2.085747 -1.99893) (xy -2.085747 -1.419) (xy -2.293561 -1.419)
+					(xy -2.293561 -2.190416) (xy -2.085747 -2.190416) (xy -1.742781 -2.190416) (xy -1.68223 -2.197033)
+					(xy -1.630259 -2.216083) (xy -1.584976 -2.24752) (xy -1.549709 -2.289167) (xy -1.528613 -2.337787)
+					(xy -1.52129 -2.39558) (xy -1.528599 -2.454717) (xy -1.549472 -2.503582) (xy -1.584036 -2.54458)
+					(xy -1.628617 -2.575429) (xy -1.680226 -2.5942) (xy -1.740815 -2.600744) (xy -2.085747 -2.600744)
+					(xy -2.085747 -2.190416) (xy -2.293561 -2.190416) (xy -2.293561 -2.79223) (xy -1.744747 -2.79223)
+				)
+			)
+			(polygon
+				(pts
+					(xy -0.159086 -1.419) (xy -1.035222 -1.419) (xy -1.035222 -2.79223) (xy -0.159086 -2.79223) (xy -0.159086 -2.600744)
+					(xy -0.827408 -2.600744) (xy -0.827408 -2.201358) (xy -0.255086 -2.201358) (xy -0.255086 -2.009872)
+					(xy -0.827408 -2.009872) (xy -0.827408 -1.610486) (xy -0.159086 -1.610486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.983591 -2.600744) (xy 0.313303 -2.600744) (xy 0.313303 -2.195887) (xy 0.881693 -2.195887)
+					(xy 0.881693 -2.004401) (xy 0.307404 -2.004401) (xy 0.307404 -1.419) (xy 0.105489 -1.419) (xy 0.105489 -2.79223)
+					(xy 0.983591 -2.79223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.357759 -2.424474) (xy 1.200979 -2.334287) (xy 1.142165 -2.424474) (xy 1.304843 -2.524406)
+					(xy 1.142165 -2.624423) (xy 1.200979 -2.714525) (xy 1.357759 -2.624423) (xy 1.357759 -2.814542)
+					(xy 1.475386 -2.814542) (xy 1.475386 -2.624423) (xy 1.632165 -2.714525) (xy 1.690979 -2.624423)
+					(xy 1.528301 -2.524406) (xy 1.690979 -2.424474) (xy 1.632165 -2.334287) (xy 1.475386 -2.424474)
+					(xy 1.475386 -2.234355) (xy 1.357759 -2.234355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.04711 -2.424474) (xy 1.89033 -2.334287) (xy 1.831516 -2.424474) (xy 1.994194 -2.524406) (xy 1.831516 -2.624423)
+					(xy 1.89033 -2.714525) (xy 2.04711 -2.624423) (xy 2.04711 -2.814542) (xy 2.164737 -2.814542) (xy 2.164737 -2.624423)
+					(xy 2.321516 -2.714525) (xy 2.38033 -2.624423) (xy 2.217652 -2.524406) (xy 2.38033 -2.424474) (xy 2.321516 -2.334287)
+					(xy 2.164737 -2.424474) (xy 2.164737 -2.234355) (xy 2.04711 -2.234355)
+				)
+			)
+		)
+	)
+	(property "Value" "C_0603_1608Metric"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "4e5feb93-e33a-49c0-b9c5-ae5884f54838")
+		(effects
+			(font
+				(size 0.25 0.25)
+				(thickness 0.05)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "6a90d38b-7c8c-43cb-91d8-10c2d2b84580")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "e5c59a39-f1e6-4e58-b310-530517d201ee")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr smd)
+	(fp_line
+		(start -1.4 -0.95)
+		(end -1.4 0.95)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "d967e18b-109c-42de-87aa-de4661750d3e")
+	)
+	(fp_line
+		(start -1.4 -0.95)
+		(end 1.4 -0.95)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "b41d8c72-4918-46ee-8917-8ac27e2b9ac5")
+	)
+	(fp_line
+		(start -1.4 0.95)
+		(end 1.4 0.95)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "8759eb8b-d5d2-4193-bb44-b0d3205730c7")
+	)
+	(fp_line
+		(start 1.4 -0.95)
+		(end 1.4 0.95)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "f61d82ec-7085-4e01-9e83-b7a66754e248")
+	)
+	(fp_rect
+		(start -1.25 -0.75)
+		(end 1.25 0.75)
+		(stroke
+			(width 0.05)
+			(type default)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "cea3083b-db9b-4b2d-adb4-86d8c06017ba")
+	)
+	(fp_line
+		(start -0.8 -0.4)
+		(end 0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "06122ef5-5764-4a31-a1df-58f084862b1c")
+	)
+	(fp_line
+		(start -0.8 0.4)
+		(end -0.8 -0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "864e65e5-cec8-4833-ae53-dec6136866be")
+	)
+	(fp_line
+		(start 0.8 -0.4)
+		(end 0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "1d2a7865-4bae-407b-82ca-a2578f9efb73")
+	)
+	(fp_line
+		(start 0.8 0.4)
+		(end -0.8 0.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "3fe6a869-68b8-4f26-8354-3cc1c9697594")
+	)
+	(pad "1" smd rect
+		(at -0.7 0)
+		(size 0.65 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 0)
+		(uuid "251ae9f1-97b4-42c7-a502-27edca1e9c60")
+	)
+	(pad "2" smd rect
+		(at 0.7 0)
+		(size 0.65 1.1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(thermal_bridge_angle 0)
+		(uuid "b3136c2f-02b9-49e1-a069-45a3c84854a1")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_SMD.3dshapes/C_0603_1608Metric.wrl"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

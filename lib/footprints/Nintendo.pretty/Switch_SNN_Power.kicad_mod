@@ -1,0 +1,230 @@
+(footprint "Switch_SNN_Power"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(property "Reference" "REF**"
+		(at 6.1 0 270)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "d2f2734b-fb98-4815-bcfe-90faf1f97a62")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.1)
+			)
+		)
+		(render_cache "REF**" 270
+			(polygon
+				(pts
+					(xy 6.89223 -1.744747) (xy 6.885145 -1.652693) (xy 6.864798 -1.571732) (xy 6.83191 -1.500002) (xy 6.786315 -1.436061)
+					(xy 6.729298 -1.383004) (xy 6.663513 -1.345157) (xy 6.587218 -1.321764) (xy 6.497888 -1.313561)
+					(xy 6.415241 -1.320805) (xy 6.342784 -1.341656) (xy 6.278609 -1.375621) (xy 6.221344 -1.423324)
+					(xy 6.183055 -1.47072) (xy 6.15226 -1.527063) (xy 6.129106 -1.593781) (xy 5.519 -1.260646) (xy 5.519 -1.523256)
+					(xy 5.952049 -1.742781) (xy 6.290416 -1.742781) (xy 6.297033 -1.68223) (xy 6.316083 -1.630259)
+					(xy 6.34752 -1.584976) (xy 6.389167 -1.549709) (xy 6.437787 -1.528613) (xy 6.49558 -1.52129) (xy 6.554717 -1.528599)
+					(xy 6.603582 -1.549472) (xy 6.64458 -1.584036) (xy 6.675429 -1.628617) (xy 6.6942 -1.680226) (xy 6.700744 -1.740815)
+					(xy 6.700744 -2.085747) (xy 6.290416 -2.085747) (xy 6.290416 -1.742781) (xy 5.952049 -1.742781)
+					(xy 6.09893 -1.817239) (xy 6.09893 -2.085747) (xy 5.519 -2.085747) (xy 5.519 -2.293561) (xy 6.89223 -2.293561)
+				)
+			)
+			(polygon
+				(pts
+					(xy 5.519 -0.159086) (xy 5.519 -1.035222) (xy 6.89223 -1.035222) (xy 6.89223 -0.159086) (xy 6.700744 -0.159086)
+					(xy 6.700744 -0.827408) (xy 6.301358 -0.827408) (xy 6.301358 -0.255086) (xy 6.109872 -0.255086)
+					(xy 6.109872 -0.827408) (xy 5.710486 -0.827408) (xy 5.710486 -0.159086)
+				)
+			)
+			(polygon
+				(pts
+					(xy 6.700744 0.983591) (xy 6.700744 0.313303) (xy 6.295887 0.313303) (xy 6.295887 0.881693) (xy 6.104401 0.881693)
+					(xy 6.104401 0.307404) (xy 5.519 0.307404) (xy 5.519 0.105489) (xy 6.89223 0.105489) (xy 6.89223 0.983591)
+				)
+			)
+			(polygon
+				(pts
+					(xy 6.524474 1.357759) (xy 6.434287 1.200979) (xy 6.524474 1.142165) (xy 6.624406 1.304843) (xy 6.724423 1.142165)
+					(xy 6.814525 1.200979) (xy 6.724423 1.357759) (xy 6.914542 1.357759) (xy 6.914542 1.475386) (xy 6.724423 1.475386)
+					(xy 6.814525 1.632165) (xy 6.724423 1.690979) (xy 6.624406 1.528301) (xy 6.524474 1.690979) (xy 6.434287 1.632165)
+					(xy 6.524474 1.475386) (xy 6.334355 1.475386) (xy 6.334355 1.357759)
+				)
+			)
+			(polygon
+				(pts
+					(xy 6.524474 2.04711) (xy 6.434287 1.89033) (xy 6.524474 1.831516) (xy 6.624406 1.994194) (xy 6.724423 1.831516)
+					(xy 6.814525 1.89033) (xy 6.724423 2.04711) (xy 6.914542 2.04711) (xy 6.914542 2.164737) (xy 6.724423 2.164737)
+					(xy 6.814525 2.321516) (xy 6.724423 2.38033) (xy 6.624406 2.217652) (xy 6.524474 2.38033) (xy 6.434287 2.321516)
+					(xy 6.524474 2.164737) (xy 6.334355 2.164737) (xy 6.334355 2.04711)
+				)
+			)
+		)
+	)
+	(property "Value" "Switch_SNN_Power"
+		(at 0 1 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "6baeb4e4-c4d4-4e5e-90bb-260be7fcd0c6")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "d046f470-18f5-4db9-a137-643bf4683175")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "437b1726-88f6-4e30-a525-4e8e06e844f8")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -4.5 5.85)
+		(end -4.5 -5.55)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "4cee9aec-9e55-4593-a897-f1658c0d97d8")
+	)
+	(fp_line
+		(start -1.75 -7.5)
+		(end 1.75 -7.5)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "c4f8ec8c-bf98-4533-a234-4456772b1fc4")
+	)
+	(fp_line
+		(start 1.75 7.5)
+		(end -1.75 7.5)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "02367faf-fabf-4c96-8e43-f3f4a618fd11")
+	)
+	(fp_line
+		(start 4.5 -5.55)
+		(end 4.5 5.85)
+		(stroke
+			(width 0.25)
+			(type default)
+		)
+		(layer "F.SilkS")
+		(uuid "638b62f6-cd2a-42a1-a83e-f5500d1ead6d")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 2.5 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(uuid "53694e72-18cf-4411-a5bd-aed29f7d20ac")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at 0 -4)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.5)
+		(thermal_bridge_angle 0)
+		(uuid "13a4853a-eae3-4286-909b-e97cd79d212e")
+	)
+	(pad "2" thru_hole circle
+		(at 0 0)
+		(size 1.9 1.9)
+		(drill 1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(clearance 0.5)
+		(thermal_bridge_angle 0)
+		(uuid "6e4a25f2-a3f3-4f17-a1dd-97ee0c663dff")
+	)
+	(pad "G" thru_hole circle
+		(at -3.4 -7)
+		(size 2.9 2.9)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_width 1)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.5)
+		(uuid "45e2181b-7b5f-434a-8159-7f06e9a940a9")
+	)
+	(pad "G" thru_hole oval
+		(at -3.25 7)
+		(size 2.6 3.1)
+		(drill oval 1.8 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_width 1)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.5)
+		(uuid "4d121c21-7edd-446c-a4e4-cff86255bb7e")
+	)
+	(pad "G" thru_hole oval
+		(at 3.25 7)
+		(size 2.6 3.1)
+		(drill oval 1.8 2.1)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_width 1)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.5)
+		(uuid "26813754-57f4-4464-aee4-fe491b20d5fa")
+	)
+	(pad "G" thru_hole circle
+		(at 3.4 -7)
+		(size 2.9 2.9)
+		(drill 1.75)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(thermal_bridge_width 1)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.5)
+		(uuid "d0800d52-3e39-4e40-9531-ce38b9daab86")
+	)
+	(embedded_fonts yes)
+	(model "${KIPRJMOD}/lib/3dmodels/SNES_SNN_Power_Switch.wrl"
+		(offset
+			(xyz 0 0 4)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz -0 -0 90)
+		)
+	)
+)

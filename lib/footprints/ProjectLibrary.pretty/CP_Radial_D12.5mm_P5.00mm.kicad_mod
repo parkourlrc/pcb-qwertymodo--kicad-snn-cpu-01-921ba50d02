@@ -1,0 +1,276 @@
+(footprint "CP_Radial_D12.5mm_P5.00mm"
+	(version 20241229)
+	(generator "pcbnew")
+	(generator_version "9.0")
+	(layer "F.Cu")
+	(descr "CP, Radial series, Radial, pin pitch=5.00mm, , diameter=12.5mm, Electrolytic Capacitor")
+	(tags "CP Radial series Radial pin pitch 5.00mm  diameter 12.5mm Electrolytic Capacitor")
+	(property "Reference" "REF**"
+		(at 0 -7.5 0)
+		(unlocked yes)
+		(layer "F.SilkS")
+		(uuid "967a52ff-9128-440f-90de-0b9096555d17")
+		(effects
+			(font
+				(face "DinC")
+				(size 1.4 1.4)
+				(thickness 0.25)
+			)
+		)
+		(render_cache "REF**" 0
+			(polygon
+				(pts
+					(xy -1.652693 -8.285145) (xy -1.571732 -8.264798) (xy -1.500002 -8.23191) (xy -1.436061 -8.186315)
+					(xy -1.383004 -8.129298) (xy -1.345157 -8.063513) (xy -1.321764 -7.987218) (xy -1.313561 -7.897888)
+					(xy -1.320805 -7.815241) (xy -1.341656 -7.742784) (xy -1.375621 -7.678609) (xy -1.423324 -7.621344)
+					(xy -1.47072 -7.583055) (xy -1.527063 -7.55226) (xy -1.593781 -7.529106) (xy -1.260646 -6.919)
+					(xy -1.523256 -6.919) (xy -1.817239 -7.49893) (xy -2.085747 -7.49893) (xy -2.085747 -6.919) (xy -2.293561 -6.919)
+					(xy -2.293561 -7.690416) (xy -2.085747 -7.690416) (xy -1.742781 -7.690416) (xy -1.68223 -7.697033)
+					(xy -1.630259 -7.716083) (xy -1.584976 -7.74752) (xy -1.549709 -7.789167) (xy -1.528613 -7.837787)
+					(xy -1.52129 -7.89558) (xy -1.528599 -7.954717) (xy -1.549472 -8.003582) (xy -1.584036 -8.04458)
+					(xy -1.628617 -8.075429) (xy -1.680226 -8.0942) (xy -1.740815 -8.100744) (xy -2.085747 -8.100744)
+					(xy -2.085747 -7.690416) (xy -2.293561 -7.690416) (xy -2.293561 -8.29223) (xy -1.744747 -8.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy -0.159086 -6.919) (xy -1.035222 -6.919) (xy -1.035222 -8.29223) (xy -0.159086 -8.29223) (xy -0.159086 -8.100744)
+					(xy -0.827408 -8.100744) (xy -0.827408 -7.701358) (xy -0.255086 -7.701358) (xy -0.255086 -7.509872)
+					(xy -0.827408 -7.509872) (xy -0.827408 -7.110486) (xy -0.159086 -7.110486)
+				)
+			)
+			(polygon
+				(pts
+					(xy 0.983591 -8.100744) (xy 0.313303 -8.100744) (xy 0.313303 -7.695887) (xy 0.881693 -7.695887)
+					(xy 0.881693 -7.504401) (xy 0.307404 -7.504401) (xy 0.307404 -6.919) (xy 0.105489 -6.919) (xy 0.105489 -8.29223)
+					(xy 0.983591 -8.29223)
+				)
+			)
+			(polygon
+				(pts
+					(xy 1.357759 -7.924474) (xy 1.200979 -7.834287) (xy 1.142165 -7.924474) (xy 1.304843 -8.024406)
+					(xy 1.142165 -8.124423) (xy 1.200979 -8.214525) (xy 1.357759 -8.124423) (xy 1.357759 -8.314542)
+					(xy 1.475386 -8.314542) (xy 1.475386 -8.124423) (xy 1.632165 -8.214525) (xy 1.690979 -8.124423)
+					(xy 1.528301 -8.024406) (xy 1.690979 -7.924474) (xy 1.632165 -7.834287) (xy 1.475386 -7.924474)
+					(xy 1.475386 -7.734355) (xy 1.357759 -7.734355)
+				)
+			)
+			(polygon
+				(pts
+					(xy 2.04711 -7.924474) (xy 1.89033 -7.834287) (xy 1.831516 -7.924474) (xy 1.994194 -8.024406) (xy 1.831516 -8.124423)
+					(xy 1.89033 -8.214525) (xy 2.04711 -8.124423) (xy 2.04711 -8.314542) (xy 2.164737 -8.314542) (xy 2.164737 -8.124423)
+					(xy 2.321516 -8.214525) (xy 2.38033 -8.124423) (xy 2.217652 -8.024406) (xy 2.38033 -7.924474) (xy 2.321516 -7.834287)
+					(xy 2.164737 -7.924474) (xy 2.164737 -7.734355) (xy 2.04711 -7.734355)
+				)
+			)
+		)
+	)
+	(property "Value" "CP_Radial_D12.5mm_P5.00mm"
+		(at 0 7.5 0)
+		(layer "F.Fab")
+		(uuid "7a17c828-7562-4bf2-b36a-4ab26e31ad4f")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at -2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "5ccf0b99-34e9-4869-823d-f5d779fe9d0f")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(property "Description" ""
+		(at -2.5 0 0)
+		(unlocked yes)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "368310df-7c5b-4330-94f9-59d25c4c3667")
+		(effects
+			(font
+				(size 1.27 1.27)
+				(thickness 0.15)
+			)
+		)
+	)
+	(attr through_hole)
+	(fp_line
+		(start -6.6 -4.05)
+		(end -5.6 -4.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "ba100059-b376-4efc-b55f-34a28147b00d")
+	)
+	(fp_line
+		(start -6.1 -4.55)
+		(end -6.1 -3.55)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "c4463917-1411-4fc6-964d-5dcc1f77f787")
+	)
+	(fp_line
+		(start 5.05 4.05)
+		(end 6.05 4.05)
+		(stroke
+			(width 0.25)
+			(type solid)
+		)
+		(layer "F.SilkS")
+		(uuid "041096df-ccd4-4a60-ab68-547f6bfb2bd0")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 6 0)
+		(stroke
+			(width 0.2)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.SilkS")
+		(uuid "00a1565d-e9c6-4fda-b334-9fc6a2af4987")
+	)
+	(fp_line
+		(start -4.3 -1.75)
+		(end 4.3 -1.75)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "dd166aaf-f74f-4ab9-bc35-803ee0c458f7")
+	)
+	(fp_line
+		(start -4.3 1.75)
+		(end -4.3 -1.75)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "d01e15cf-84b8-4a77-bde5-4afb6bf397bf")
+	)
+	(fp_line
+		(start 4.3 -1.75)
+		(end 4.3 1.75)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "e81d5791-bfbd-4c02-8556-6a4513c5ede7")
+	)
+	(fp_line
+		(start 4.3 1.75)
+		(end -4.3 1.75)
+		(stroke
+			(width 0.2)
+			(type dash)
+		)
+		(layer "B.SilkS")
+		(uuid "55a87147-172e-4a26-aff6-dda7a954eb26")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 6.25 0)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "e5ac6156-37da-4e90-8d8f-4e7c9bfd7283")
+	)
+	(fp_line
+		(start -4.125 -2.55)
+		(end -2.875 -2.55)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "0f2cff57-7efc-4797-8db0-0e5e34f79841")
+	)
+	(fp_line
+		(start -3.5 -3.175)
+		(end -3.5 -1.925)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(layer "F.Fab")
+		(uuid "ac7db60f-e677-450a-adae-f08605970323")
+	)
+	(fp_circle
+		(center 0 0)
+		(end 6.25 0)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "627079be-a687-4e39-a5d2-4f3463f1b281")
+	)
+	(fp_text user "${REFERENCE}"
+		(at 0 0 0)
+		(layer "F.Fab")
+		(uuid "da034bcc-f1ae-45d5-bab2-1d399fa65e8a")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+		)
+	)
+	(pad "1" thru_hole circle
+		(at -2.5 0)
+		(size 1.95 1.95)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(zone_connect 1)
+		(thermal_bridge_width 0.6)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.3)
+		(uuid "d813452b-53bb-4fe0-811d-3daf94f895af")
+	)
+	(pad "2" thru_hole circle
+		(at 2.5 0)
+		(size 1.95 1.95)
+		(drill 1.2)
+		(layers "*.Cu" "*.Mask")
+		(remove_unused_layers no)
+		(zone_connect 1)
+		(thermal_bridge_width 0.6)
+		(thermal_bridge_angle 0)
+		(thermal_gap 0.3)
+		(uuid "b7723b69-ebd3-4b04-a429-1063c4df8d33")
+	)
+	(embedded_fonts no)
+	(model "${KICAD9_3DMODEL_DIR}/Capacitor_THT.3dshapes/CP_Radial_D12.5mm_P5.00mm.wrl"
+		(offset
+			(xyz -2.5 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

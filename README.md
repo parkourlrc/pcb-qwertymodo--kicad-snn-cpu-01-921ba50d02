@@ -5,6 +5,9 @@ Open Source Hardware reproduction of the late model SNES (often referred to as t
 <p align="center">
   <img src="img/pcb_3d_top.jpg">
 </p>
+<p align="center">
+  <img src="img/pcb_3d_bottom.jpg">
+</p>
 
 This project aims to recreate the original hardware as accurately as possible.  Changes to accomodate modern parts where the originals are no longer available may be included.  Further modifications such as video output restoration or digital audio output are possible, but will not be included in the master branch of this repository.  Such modifications will only be made in separate branches or forks.
 

@@ -1,1 +1,2 @@
+DA1-DA11: Unable to determine the exact diodes used, BAT54AW-AU and BAT54CW-AU are the best matches I can find
 U11: TLV803EB42VDBZR - Needs footprint adapted to SOT23

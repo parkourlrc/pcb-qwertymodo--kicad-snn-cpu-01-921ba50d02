@@ -6,8 +6,8 @@
 	(paper "A4" portrait)
 	(title_block
 		(title "Main SOC/RAM")
-		(date "2025-05-05")
-		(rev "0.9")
+		(date "2025-12-12")
+		(rev "1.0")
 		(company "qwertymodo")
 		(comment 1 "SNN-CPU-01(1997)")
 	)
@@ -16296,7 +16296,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "21.47727MHz"
 			(at 31.75 34.29 0)
 			(effects
 				(font

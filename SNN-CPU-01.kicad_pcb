@@ -10,7 +10,7 @@
 	(title_block
 		(title "Super Nintendo Entertainment System")
 		(date "2025-04-17")
-		(rev "0.1")
+		(rev "1.0")
 		(company "Reverse engineering by qwertymodo")
 		(comment 1 "Reference PCB scans by YveltalGriffin")
 		(comment 2 "SNN-CPU-01(1997)")
@@ -1609,7 +1609,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -2794,7 +2794,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -5687,7 +5687,7 @@
 				)
 			)
 		)
-		(property "Value" "Crystal"
+		(property "Value" "21.47727MHz"
 			(at -0.06 3.525 0)
 			(layer "F.Fab")
 			(uuid "bd077c2f-6399-40df-8d86-47945a19a63b")
@@ -5698,7 +5698,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6016,7 +6016,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -6322,7 +6322,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -6603,7 +6603,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -7886,7 +7886,7 @@
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net 55 "GND")
 			(pinfunction "GND")
-			(pintype "passive")
+			(pintype "power_in")
 			(thermal_bridge_angle 0)
 			(thermal_gap 0.35)
 			(uuid "5393024d-d85e-4203-84ca-282f14ad6bd5")
@@ -9098,7 +9098,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9386,7 +9386,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -9732,7 +9732,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10041,7 +10041,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -10427,7 +10427,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13030,7 +13030,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13340,7 +13340,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13649,7 +13649,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -13942,7 +13942,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16589,7 +16589,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -16919,7 +16919,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -2.5 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20074,7 +20074,7 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at -1.25 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -20916,7 +20916,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -21181,7 +21181,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -21427,7 +21427,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -21796,7 +21796,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22075,7 +22075,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22310,7 +22310,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -22535,7 +22535,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(layer "B.Fab")
 			(hide yes)
@@ -22810,7 +22810,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -23020,7 +23020,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -23267,7 +23267,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -23500,7 +23500,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -23719,7 +23719,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -23991,7 +23991,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -24210,7 +24210,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -24422,7 +24422,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -24658,7 +24658,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -24877,7 +24877,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25147,7 +25147,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25367,7 +25367,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25606,7 +25606,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -25823,7 +25823,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -26071,7 +26071,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -26301,7 +26301,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -26550,7 +26550,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -26814,7 +26814,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27068,7 +27068,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27307,7 +27307,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27540,7 +27540,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -27799,7 +27799,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -28033,7 +28033,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -28383,7 +28383,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -28620,7 +28620,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -28873,7 +28873,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -29104,7 +29104,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -29335,7 +29335,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -29588,7 +29588,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -29822,7 +29822,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -30045,7 +30045,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -30280,7 +30280,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -30518,7 +30518,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -30760,7 +30760,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -30982,7 +30982,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -31219,7 +31219,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -31461,7 +31461,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -31710,7 +31710,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -31926,7 +31926,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -32156,7 +32156,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -32399,7 +32399,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -32629,7 +32629,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -32859,7 +32859,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33099,7 +33099,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33335,7 +33335,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33570,7 +33570,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -33795,7 +33795,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34026,7 +34026,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34258,7 +34258,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34495,7 +34495,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34738,7 +34738,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -34974,7 +34974,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35199,7 +35199,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35433,7 +35433,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35645,7 +35645,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -35877,7 +35877,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36146,7 +36146,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36389,7 +36389,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36615,7 +36615,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -36842,7 +36842,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37101,7 +37101,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37316,7 +37316,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37564,7 +37564,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -37787,7 +37787,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38006,7 +38006,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38246,7 +38246,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38476,7 +38476,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38711,7 +38711,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -38963,7 +38963,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39187,7 +39187,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39441,7 +39441,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39671,7 +39671,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -39924,7 +39924,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40164,7 +40164,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40399,7 +40399,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40652,7 +40652,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -40869,7 +40869,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -41128,7 +41128,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -41357,7 +41357,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -41593,7 +41593,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(layer "B.Fab")
 			(hide yes)
@@ -41860,7 +41860,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42083,7 +42083,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42373,7 +42373,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42611,7 +42611,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -42858,7 +42858,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43102,7 +43102,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43336,7 +43336,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43584,7 +43584,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -43820,7 +43820,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -44058,7 +44058,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -44335,7 +44335,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -44584,7 +44584,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -44829,7 +44829,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45057,7 +45057,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45283,7 +45283,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 90)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45510,7 +45510,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 180)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -45780,7 +45780,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46023,7 +46023,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46247,7 +46247,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46501,7 +46501,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -46758,7 +46758,7 @@
 				(justify mirror)
 			)
 		)
-		(property "Datasheet" ""
+		(property "Datasheet" "~"
 			(at 0 0 0)
 			(unlocked yes)
 			(layer "B.Fab")
@@ -205870,45 +205870,6 @@
 		)
 	)
 	(zone
-		(net 210)
-		(net_name "Net-(U10-R_PRE)")
-		(layer "F.Cu")
-		(uuid "0dfc85d1-bb75-4007-a0d3-d4afcfe13a47")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30015)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 77.125 51.282707) (xy 77.275 51.282707) (xy 77.575 50.700105) (xy 77.2 49.899) (xy 76.825 50.700105)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 77.20496 49.916002) (xy 77.210597 49.921638) (xy 77.572563 50.694899) (xy 77.572966 50.703844)
-				(xy 77.572368 50.705215) (xy 77.278267 51.276363) (xy 77.271433 51.28215) (xy 77.267865 51.282707)
-				(xy 77.132135 51.282707) (xy 77.123862 51.27928) (xy 77.121733 51.276363) (xy 76.827631 50.705215)
-				(xy 76.82689 50.696291) (xy 76.827437 50.694899) (xy 77.189404 49.921638) (xy 77.196015 49.915598)
-			)
-		)
-	)
-	(zone
 		(net 170)
 		(net_name "PA1")
 		(layer "F.Cu")
@@ -209250,6 +209211,42 @@
 				(xy 116.452224 112.243009) (xy 116.447261 112.250462) (xy 116.443009 112.252224) (xy 115.969535 112.345587)
 				(xy 115.960755 112.343825) (xy 115.956238 112.338003) (xy 115.925419 112.250707) (xy 115.699108 111.609671)
 				(xy 115.699586 111.600731) (xy 115.701865 111.597508) (xy 115.797506 111.501867) (xy 115.805778 111.498441)
+			)
+		)
+	)
+	(zone
+		(net 210)
+		(net_name "Net-(U10-R_PRE)")
+		(layer "F.Cu")
+		(uuid "2f6498fb-aa8a-41c7-8288-c42549b20971")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30004)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 77.125 51.282707) (xy 77.275 51.282707) (xy 77.575 50.700105) (xy 77.2 49.899) (xy 76.825 50.700105)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 77.125 51.282707) (xy 77.275 51.282707) (xy 77.575 50.700105) (xy 77.2 49.899) (xy 76.825 50.700105)
 			)
 		)
 	)
@@ -212617,45 +212614,6 @@
 		)
 	)
 	(zone
-		(net 20)
-		(net_name "Net-(U8-RESET)")
-		(layer "F.Cu")
-		(uuid "688acca2-84c1-4b8c-9d46-d371b3cf3099")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30000)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 55.91 127.225) (xy 55.91 127.075) (xy 54.65 126.52) (xy 53.599 127.15) (xy 54.65 127.78)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 54.65553 126.522436) (xy 55.903017 127.071924) (xy 55.909206 127.078394) (xy 55.91 127.08263)
-				(xy 55.91 127.217369) (xy 55.906573 127.225642) (xy 55.903016 127.228076) (xy 54.655539 127.77756)
-				(xy 54.646587 127.777759) (xy 54.644808 127.776888) (xy 53.615739 127.160033) (xy 53.610406 127.152842)
-				(xy 53.61172 127.143985) (xy 53.615738 127.139966) (xy 54.64481 126.52311) (xy 54.653665 126.521797)
-			)
-		)
-	)
-	(zone
 		(net 0)
 		(net_name "")
 		(layer "F.Cu")
@@ -212726,6 +212684,44 @@
 				(xy 99.495225 111.25004) (xy 99.022829 111.155112) (xy 99.015393 111.150122) (xy 99.013663 111.141336)
 				(xy 99.0141 111.139747) (xy 99.322242 110.268423) (xy 99.328232 110.261766) (xy 99.333273 110.260624)
 				(xy 99.468484 110.260624)
+			)
+		)
+	)
+	(zone
+		(net 214)
+		(net_name "COMPOSITE")
+		(layer "F.Cu")
+		(uuid "6a938e67-4508-4ccd-824d-959ceff9e323")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 55.201465 51.107531) (xy 55.307531 51.001465) (xy 54.982707 49.724419) (xy 54.099293 49.899293)
+				(xy 53.924419 50.782707)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 55.201465 51.107531) (xy 55.307531 51.001465) (xy 54.982707 49.724419) (xy 54.099293 49.899293)
+				(xy 53.924419 50.782707)
 			)
 		)
 	)
@@ -214588,46 +214584,6 @@
 		(polygon
 			(pts
 				(xy 114.325 155.05) (xy 114.325 155.35) (xy 127.675 155.35) (xy 127.675 155.05)
-			)
-		)
-	)
-	(zone
-		(net 211)
-		(net_name "Net-(U10-L_PRE)")
-		(layer "F.Cu")
-		(uuid "85ddfbf1-a539-45b6-b477-464fa591904c")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30006)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 71.960004 51.36607) (xy 72.06607 51.260004) (xy 72.15488 50.384182) (xy 71.399293 49.899293)
-				(xy 71.237723 50.782707)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 71.413977 49.908716) (xy 72.148834 50.380302) (xy 72.153946 50.387655) (xy 72.154155 50.391329)
-				(xy 72.06649 51.255857) (xy 72.063123 51.26295) (xy 71.967443 51.35863) (xy 71.95917 51.362057)
-				(xy 71.951819 51.359459) (xy 71.243131 50.787075) (xy 71.238848 50.779211) (xy 71.238972 50.775873)
-				(xy 71.396153 49.916459) (xy 71.401012 49.908938) (xy 71.409767 49.907056)
 			)
 		)
 	)
@@ -217926,46 +217882,6 @@
 		)
 	)
 	(zone
-		(net 1)
-		(net_name "Net-(U6-REF)")
-		(layer "F.Cu")
-		(uuid "b46abd23-a444-49e0-a923-006ad0584838")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 130.886403 51.907531) (xy 130.992469 52.013597) (xy 132.375581 51.582707) (xy 132.200707 50.699293)
-				(xy 131.317293 50.524419)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 132.193024 50.697772) (xy 132.200473 50.702739) (xy 132.202228 50.706976) (xy 132.373539 51.572392)
-				(xy 132.371784 51.581173) (xy 132.365542 51.585834) (xy 130.999221 52.011493) (xy 130.990303 52.010682)
-				(xy 130.987468 52.008596) (xy 130.891403 51.912531) (xy 130.887976 51.904258) (xy 130.888505 51.900783)
-				(xy 131.314166 50.534455) (xy 131.319897 50.527578) (xy 131.327605 50.52646)
-			)
-		)
-	)
-	(zone
 		(net 98)
 		(net_name "SYSCLK")
 		(layer "F.Cu")
@@ -219370,6 +219286,44 @@
 		)
 	)
 	(zone
+		(net 1)
+		(net_name "Net-(U6-REF)")
+		(layer "F.Cu")
+		(uuid "cddc74cd-bc3e-4615-a1b6-b7dfd1164193")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 130.886403 51.907531) (xy 130.992469 52.013597) (xy 132.375581 51.582707) (xy 132.200707 50.699293)
+				(xy 131.317293 50.524419)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 130.886403 51.907531) (xy 130.992469 52.013597) (xy 132.375581 51.582707) (xy 132.200707 50.699293)
+				(xy 131.317293 50.524419)
+			)
+		)
+	)
+	(zone
 		(net 144)
 		(net_name "Net-(U1-VAB7)")
 		(layer "F.Cu")
@@ -219396,6 +219350,42 @@
 				(xy 80.310648 148.704352) (xy 80.325 148.739) (xy 80.325 149.241) (xy 80.310648 149.275648) (xy 80.276 149.29)
 				(xy 77.855296 149.29) (xy 77.820648 149.275648) (xy 77.318648 148.773648) (xy 77.304296 148.739)
 				(xy 77.318648 148.704352) (xy 77.353296 148.69) (xy 80.276 148.69)
+			)
+		)
+	)
+	(zone
+		(net 20)
+		(net_name "Net-(U8-RESET)")
+		(layer "F.Cu")
+		(uuid "d0486a45-af7a-441d-85a2-c280aa670268")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30000)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 55.91 127.225) (xy 55.91 127.075) (xy 54.65 126.52) (xy 53.599 127.15) (xy 54.65 127.78)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 55.91 127.225) (xy 55.91 127.075) (xy 54.65 126.52) (xy 53.599 127.15) (xy 54.65 127.78)
 			)
 		)
 	)
@@ -219774,6 +219764,44 @@
 				(xy 98.753181 94.05874) (xy 98.746521 94.064726) (xy 98.742626 94.065393) (xy 98.607374 94.065393)
 				(xy 98.599101 94.061966) (xy 98.596819 94.05874) (xy 98.529157 93.917233) (xy 98.263628 93.361911)
 				(xy 98.263151 93.352971) (xy 98.267666 93.347151) (xy 98.668485 93.078368) (xy 98.677264 93.076607)
+			)
+		)
+	)
+	(zone
+		(net 211)
+		(net_name "Net-(U10-L_PRE)")
+		(layer "F.Cu")
+		(uuid "d70a880a-2119-47cb-899a-781d57fcb575")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 71.960004 51.36607) (xy 72.06607 51.260004) (xy 72.15488 50.384182) (xy 71.399293 49.899293)
+				(xy 71.237723 50.782707)
+			)
+		)
+		(filled_polygon
+			(layer "F.Cu")
+			(pts
+				(xy 71.960004 51.36607) (xy 72.06607 51.260004) (xy 72.15488 50.384182) (xy 71.399293 49.899293)
+				(xy 71.237723 50.782707)
 			)
 		)
 	)
@@ -221383,46 +221411,6 @@
 				(xy 69.557331 69.12785) (xy 69.156516 69.39663) (xy 69.147737 69.398392) (xy 69.143484 69.39663)
 				(xy 68.742668 69.12785) (xy 68.737705 69.120397) (xy 68.738628 69.113088) (xy 69.071819 68.41626)
 				(xy 69.078479 68.410274) (xy 69.082374 68.409607) (xy 69.217626 68.409607)
-			)
-		)
-	)
-	(zone
-		(net 214)
-		(net_name "COMPOSITE")
-		(layer "F.Cu")
-		(uuid "f425bda9-2096-4016-aa69-a4d6b978e15a")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 55.201465 51.107531) (xy 55.307531 51.001465) (xy 54.982707 49.724419) (xy 54.099293 49.899293)
-				(xy 53.924419 50.782707)
-			)
-		)
-		(filled_polygon
-			(layer "F.Cu")
-			(pts
-				(xy 54.98061 49.728327) (xy 54.98544 49.735165) (xy 55.30589 50.995014) (xy 55.304608 51.003876)
-				(xy 55.302824 51.006171) (xy 55.206171 51.102824) (xy 55.197898 51.106251) (xy 55.195014 51.10589)
-				(xy 53.935165 50.78544) (xy 53.927992 50.780079) (xy 53.926572 50.771829) (xy 54.097772 49.906973)
-				(xy 54.102739 49.899526) (xy 54.10697 49.897773) (xy 54.971829 49.726572)
 			)
 		)
 	)
@@ -231023,46 +231011,6 @@
 		)
 	)
 	(zone
-		(net 219)
-		(net_name "Net-(U1-XTAL1)")
-		(layer "B.Cu")
-		(uuid "0c905c67-8407-4bde-8c3d-d4c6cad4c905")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30001)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 56.56 99.142707) (xy 57.16 99.142707) (xy 57.742707 97.175581) (xy 56.86 96.999) (xy 55.977293 97.175581)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 57.730145 97.173068) (xy 57.737585 97.178051) (xy 57.739323 97.186836) (xy 57.739068 97.187864)
-				(xy 57.162481 99.13433) (xy 57.156846 99.141289) (xy 57.151263 99.142707) (xy 56.568737 99.142707)
-				(xy 56.560464 99.13928) (xy 56.557519 99.13433) (xy 56.282817 98.206981) (xy 55.980931 97.187862)
-				(xy 55.981867 97.178958) (xy 55.988826 97.173323) (xy 55.989849 97.173069) (xy 56.857706 96.999459)
-				(xy 56.862294 96.999459)
-			)
-		)
-	)
-	(zone
 		(net 159)
 		(net_name "A2")
 		(layer "B.Cu")
@@ -233779,46 +233727,6 @@
 				(xy 101.776422 91.46015) (xy 101.775 91.445714) (xy 101.775 91.35) (xy 98.871674 88.446674) (xy 98.85 88.394348)
 				(xy 98.85 86.530652) (xy 98.871674 86.478326) (xy 99.05 86.3) (xy 99.05 84.5) (xy 98.871674 84.321674)
 				(xy 98.85 84.269348) (xy 98.85 83.180652) (xy 98.871674 83.128326) (xy 100.748674 81.251326) (xy 100.801 81.229652)
-			)
-		)
-	)
-	(zone
-		(net 219)
-		(net_name "Net-(U1-XTAL1)")
-		(layer "B.Cu")
-		(uuid "28966a85-08d0-4a53-b338-3dcf65009655")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30004)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 57.072133 103.047869) (xy 56.647869 103.472133) (xy 56.819215 104.39509) (xy 57.800707 104.200707)
-				(xy 57.99509 103.219215)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 57.078187 103.048993) (xy 57.983449 103.217053) (xy 57.990956 103.221932) (xy 57.992815 103.230692)
-				(xy 57.992789 103.230829) (xy 57.802228 104.193024) (xy 57.797259 104.200474) (xy 57.793024 104.202228)
-				(xy 56.830829 104.392789) (xy 56.822048 104.391035) (xy 56.817079 104.383585) (xy 56.648993 103.478187)
-				(xy 56.650852 103.469427) (xy 56.652218 103.467783) (xy 57.067779 103.052222) (xy 57.076051 103.048796)
 			)
 		)
 	)
@@ -237002,45 +236910,6 @@
 		)
 	)
 	(zone
-		(net 30)
-		(net_name "Net-(U10-L_APU)")
-		(layer "B.Cu")
-		(uuid "52334bce-767d-4bf2-9484-7ac210222741")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30008)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 126.2 67.060624) (xy 125.7 67.060624) (xy 125.359607 67.952455) (xy 125.85 68.051) (xy 126.340393 67.952455)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 126.19827 67.064051) (xy 126.201555 67.070505) (xy 126.338648 67.941374) (xy 126.336549 67.950079)
-				(xy 126.329395 67.954664) (xy 125.852305 68.050536) (xy 125.847695 68.050536) (xy 125.373163 67.955179)
-				(xy 125.365727 67.950189) (xy 125.363997 67.941403) (xy 125.364534 67.939545) (xy 125.697127 67.068152)
-				(xy 125.703279 67.061645) (xy 125.708058 67.060624) (xy 126.189997 67.060624)
-			)
-		)
-	)
-	(zone
 		(net 150)
 		(net_name "D1")
 		(layer "B.Cu")
@@ -238980,6 +238849,42 @@
 			(layer "B.Cu")
 			(pts
 				(xy 89.965735 94.522215) (xy 89.55 94.801) (xy 89.134265 94.522215) (xy 89.475 94.009607) (xy 89.625 94.009607)
+			)
+		)
+	)
+	(zone
+		(net 57)
+		(net_name "CIC_SEED")
+		(layer "B.Cu")
+		(uuid "685159a9-89df-4fde-be43-31a5b30be006")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30003)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 84.26494 53.725) (xy 84.26494 53.575) (xy 82.824419 54.017293) (xy 82.999 54.9) (xy 83.882707 55.075581)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 84.26494 53.725) (xy 84.26494 53.575) (xy 82.824419 54.017293) (xy 82.999 54.9) (xy 83.882707 55.075581)
 			)
 		)
 	)
@@ -242417,6 +242322,42 @@
 		)
 	)
 	(zone
+		(net 219)
+		(net_name "Net-(U1-XTAL1)")
+		(layer "B.Cu")
+		(uuid "85566a70-8fcc-49e3-89c5-3958b303a5af")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30002)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 56.56 99.142707) (xy 57.16 99.142707) (xy 57.742707 97.175581) (xy 56.86 96.999) (xy 55.977293 97.175581)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 56.56 99.142707) (xy 57.16 99.142707) (xy 57.742707 97.175581) (xy 56.86 96.999) (xy 55.977293 97.175581)
+			)
+		)
+	)
+	(zone
 		(net 83)
 		(net_name "4016.D0")
 		(layer "B.Cu")
@@ -243023,6 +242964,44 @@
 				(xy 110.428326 90.321674) (xy 110.346674 90.403326) (xy 110.294348 90.425) (xy 109.605652 90.425)
 				(xy 109.553326 90.403326) (xy 109.471674 90.321674) (xy 109.45 90.269348) (xy 109.45 88.6) (xy 108.596674 87.746674)
 				(xy 108.575 87.694348) (xy 108.575 87.478652) (xy 108.596674 87.426326) (xy 108.649 87.404652)
+			)
+		)
+	)
+	(zone
+		(net 219)
+		(net_name "Net-(U1-XTAL1)")
+		(layer "B.Cu")
+		(uuid "8e29cf90-6ecd-4fee-9de2-ec5749cf96c2")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30004)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 57.072133 103.047869) (xy 56.647869 103.472133) (xy 56.819215 104.39509) (xy 57.800707 104.200707)
+				(xy 57.99509 103.219215)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 57.072133 103.047869) (xy 56.647869 103.472133) (xy 56.819215 104.39509) (xy 57.800707 104.200707)
+				(xy 57.99509 103.219215)
 			)
 		)
 	)
@@ -246356,46 +246335,6 @@
 		)
 	)
 	(zone
-		(net 218)
-		(net_name "Net-(U1-XTAL0)")
-		(layer "B.Cu")
-		(uuid "b0a8185f-31e1-4dd4-890b-9278d09e8bef")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30002)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 61.64 99.142707) (xy 62.24 99.142707) (xy 62.822707 97.175581) (xy 61.94 96.999) (xy 61.057293 97.175581)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 62.810145 97.173068) (xy 62.817585 97.178051) (xy 62.819323 97.186836) (xy 62.819068 97.187864)
-				(xy 62.242481 99.13433) (xy 62.236846 99.141289) (xy 62.231263 99.142707) (xy 61.648737 99.142707)
-				(xy 61.640464 99.13928) (xy 61.637519 99.13433) (xy 61.362817 98.206981) (xy 61.060931 97.187862)
-				(xy 61.061867 97.178958) (xy 61.068826 97.173323) (xy 61.069849 97.173069) (xy 61.937706 96.999459)
-				(xy 61.942294 96.999459)
-			)
-		)
-	)
-	(zone
 		(net 146)
 		(net_name "PA7")
 		(layer "B.Cu")
@@ -248289,46 +248228,6 @@
 		)
 	)
 	(zone
-		(net 219)
-		(net_name "Net-(U1-XTAL1)")
-		(layer "B.Cu")
-		(uuid "c5b4f473-b302-462c-b0a6-195f6e964d76")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30000)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 59.306692 106.060246) (xy 59.660246 105.706692) (xy 58.63147 103.64443) (xy 57.799293 104.199293)
-				(xy 57.24443 105.03147)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 58.636657 103.655034) (xy 58.637392 103.656302) (xy 59.656485 105.699153) (xy 59.657111 105.708086)
-				(xy 59.654288 105.712649) (xy 59.312649 106.054288) (xy 59.304376 106.057715) (xy 59.299153 106.056485)
-				(xy 57.256302 105.037392) (xy 57.250429 105.030632) (xy 57.251055 105.021699) (xy 57.25179 105.020431)
-				(xy 57.797995 104.201239) (xy 57.801237 104.197996) (xy 58.620431 103.651789) (xy 58.629216 103.650052)
-			)
-		)
-	)
-	(zone
 		(net 152)
 		(net_name "A8")
 		(layer "B.Cu")
@@ -249897,6 +249796,42 @@
 		)
 	)
 	(zone
+		(net 218)
+		(net_name "Net-(U1-XTAL0)")
+		(layer "B.Cu")
+		(uuid "de08ec44-097f-4ecd-bf80-2a07cfa9ef59")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30001)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 61.64 99.142707) (xy 62.24 99.142707) (xy 62.822707 97.175581) (xy 61.94 96.999) (xy 61.057293 97.175581)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 61.64 99.142707) (xy 62.24 99.142707) (xy 62.822707 97.175581) (xy 61.94 96.999) (xy 61.057293 97.175581)
+			)
+		)
+	)
+	(zone
 		(net 54)
 		(net_name "Net-(C30-Pad2)")
 		(layer "B.Cu")
@@ -249996,6 +249931,44 @@
 			(layer "B.Cu")
 			(pts
 				(xy 111.140393 73.625) (xy 111.140393 73.775) (xy 110.427785 74.115735) (xy 110.149 73.7) (xy 110.427785 73.284265)
+			)
+		)
+	)
+	(zone
+		(net 219)
+		(net_name "Net-(U1-XTAL1)")
+		(layer "B.Cu")
+		(uuid "dfaa4d77-bdb4-40e5-ae58-6b15bb26193f")
+		(name "$teardrop_padvia$")
+		(hatch none 0.1)
+		(priority 30000)
+		(attr
+			(teardrop
+				(type padvia)
+			)
+		)
+		(connect_pads yes
+			(clearance 0)
+		)
+		(min_thickness 0.0254)
+		(filled_areas_thickness no)
+		(fill yes
+			(thermal_gap 0.5)
+			(thermal_bridge_width 0.5)
+			(island_removal_mode 1)
+			(island_area_min 10)
+		)
+		(polygon
+			(pts
+				(xy 59.306692 106.060246) (xy 59.660246 105.706692) (xy 58.63147 103.64443) (xy 57.799293 104.199293)
+				(xy 57.24443 105.03147)
+			)
+		)
+		(filled_polygon
+			(layer "B.Cu")
+			(pts
+				(xy 59.306692 106.060246) (xy 59.660246 105.706692) (xy 58.63147 103.64443) (xy 57.799293 104.199293)
+				(xy 57.24443 105.03147)
 			)
 		)
 	)
@@ -252382,45 +252355,6 @@
 				(xy 72.201 63.65) (xy 71.699 63.65) (xy 71.646674 63.628326) (xy 71.625 63.576) (xy 71.625 62.55)
 				(xy 71.471674 62.396674) (xy 71.45 62.344348) (xy 71.45 59.075) (xy 65.121674 52.746674) (xy 65.1 52.694348)
 				(xy 65.1 49.924) (xy 65.121674 49.871674) (xy 65.174 49.85) (xy 66.351 49.85)
-			)
-		)
-	)
-	(zone
-		(net 57)
-		(net_name "CIC_SEED")
-		(layer "B.Cu")
-		(uuid "f75e898a-c7e9-4a64-b046-6d44c40628ad")
-		(name "$teardrop_padvia$")
-		(hatch none 0.1)
-		(priority 30003)
-		(attr
-			(teardrop
-				(type padvia)
-			)
-		)
-		(connect_pads yes
-			(clearance 0)
-		)
-		(min_thickness 0.0254)
-		(filled_areas_thickness no)
-		(fill yes
-			(thermal_gap 0.5)
-			(thermal_bridge_width 0.5)
-			(island_removal_mode 1)
-			(island_area_min 10)
-		)
-		(polygon
-			(pts
-				(xy 84.26494 53.725) (xy 84.26494 53.575) (xy 82.824419 54.017293) (xy 82.999 54.9) (xy 83.882707 55.075581)
-			)
-		)
-		(filled_polygon
-			(layer "B.Cu")
-			(pts
-				(xy 84.25872 53.580494) (xy 84.264425 53.587397) (xy 84.26494 53.590831) (xy 84.26494 53.723375)
-				(xy 84.264498 53.726561) (xy 83.885649 55.065185) (xy 83.880099 55.072212) (xy 83.872111 55.073475)
-				(xy 83.006679 54.901525) (xy 82.999232 54.896551) (xy 82.997481 54.892319) (xy 82.826467 54.027649)
-				(xy 82.828224 54.018868) (xy 82.83451 54.014194) (xy 84.249807 53.579646)
 			)
 		)
 	)
